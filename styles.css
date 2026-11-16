@@ -1,0 +1,34 @@
+body {
+    background-color: #F3DBEA;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+p {color: #B37495;}
+h1 {color: #430C27; font-size:3em}
+h2 {color: #802754;}
+a {color:indigo;}
+
+nav {
+    background-color:lavenderblush;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 15px;
+}
+
+hr {
+    border: 1px solid #802754;
+    margin: 20px 0;
+}
+
+
+@media only screen and (max-width: 800px) {
+            nav a {display: block; width: 100%; padding: 5px;}
+            span {display: none;}
+        }
+
+
+img {
+    border-radius: 15px;
+}
+
