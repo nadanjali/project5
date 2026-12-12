@@ -1,43 +1,213 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>What I've Learned</title>
-</head>
-<body>
+ <html>
+ <head>
+     <meta charset="utf-8">
+     <title>SU Abroad Tips & Tricks</title>
+     <link rel="stylesheet" href="styles.css">
+     <style>
 
+        h1 {
+            text-align: center;
+        }
+
+        .image-row {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            background-color: #430C27;
+            padding: 30px;
+            gap: 20px;
+            margin: 20px 0;
+            border-radius: 20px;
+        }
+
+        .image-row img {
+            width: 250px;
+            height: 250px;
+            object-fit: cover;
+        }
+         
+        #slideshow-container {
+             width: 90%;
+             max-width: 1200px;
+             margin: auto;      
+         }
+
+         
+        #bigimages {margin-right: 100px;}
+        #photoinfo {padding: 100px;}
+        #thumbnails {width: 840px; margin: auto; padding-top: 20px; text-align: center;}
+        #photoinfo {
+            margin-left: 540px;
+            padding: 0;
+        }
+
+        #photoinfo h2 {
+            margin-top: 0;
+        }
+         
+        #MADWorldthumb, #semesterthumb, #transportationthumb, #shockthumb {
+            width: 100px;
+            height: 75px;
+            object-fit: cover;
+        }
+
+        #semester, #transportation, #shock {display: none;}
+
+        #semesterinfo, #transportationinfo, #shockinfo {display: none;}
+
+        #bigimages {float: left;}
+        #bigimages img{
+            width: 500px;
+            height: 350px;
+            object-fit: cover;
+        }
+        #thumbnails {clear: both;}
+
+        .slideshow-background {
+            background-color: lavenderblush;
+            padding: 40px;
+            border-radius: 20px;
+            width: 90%;
+            max-width: 1200px;
+            margin: 30px auto;
+            box-sizing: border-box;
+        }
+
+        #thumbnails button {
+            border: none;
+            background: none;
+            padding: 0;
+            cursor: pointer;
+        }
+
+        #thumbnails button:focus-visible {
+            outline: 3px solid white;
+            outline-offset: 4px;
+        }
+
+        #thumbnails button img {
+            width: 100px;
+            height: 75px;
+            object-fit: cover;
+        }
+
+     </style>
+     <script>
+        function PhotosOff () {
+            document.getElementById('MADWorld').style.display = 'none';
+            document.getElementById('semester').style.display = 'none';
+            document.getElementById('transportation').style.display = 'none';
+            document.getElementById('shock').style.display = 'none';
+        
+            document.getElementById('MADWorldinfo').style.display = 'none';
+            document.getElementById('semesterinfo').style.display = 'none';
+            document.getElementById('transportationinfo').style.display = 'none';
+            document.getElementById('shockinfo').style.display = 'none';
+            
+        }
+
+        function MADWorldOn () {
+            document.getElementById('MADWorld').style.display = 'block';
+            document.getElementById('MADWorldinfo').style.display = 'block';
+        }
+
+        function SemesterOn () {
+            document.getElementById('semester').style.display = 'block';
+            document.getElementById('semesterinfo').style.display = 'block';
+        }
+
+        function TransportationOn () {
+            document.getElementById('transportation').style.display = 'block';
+            document.getElementById('transportationinfo').style.display = 'block';
+        }
+
+        function ShockOn () {
+            document.getElementById('shock').style.display = 'block';
+            document.getElementById('shockinfo').style.display = 'block';
+        }
+
+     </script>
+ </head>
+ <body>
     <nav>
         <a href=index.html>Home</a> <span>|</span> 
-        <a href= tips.html>Tips from Adventures</a> <span>|</span>
-        <a href=learned.html>A Learning Experience</a>
+        <a href= tips.html>My Adventures</a> <span>|</span>
+        <a href=learned.html>SU Abroad Tips & Tricks</a>
     </nav>
 
-    <h1>A Learning Experience</h1>
-    <img src="" alt="">
-    <img src="" alt="">
-    <p></p>
+    <h1>Syracuse Abroad Tips - Slideshow</h1>
+    <div class="image-row">
+        <img src="images/pageone/building1.jpeg" alt="Header" width="400">
+        <img src="images/pagetwo/garden.jpeg" alt="Header" width="400">
+        <img src="images/pageone/building2.jpeg" alt="Header" width="400">
+        <img src="images/pagetwo/pants.jpeg" alt="Header" width="400">
+    </div> <br> <br>
 
-    <h2>MADWorld</h2>
-    <p></p>
+<div class="slideshow-background">
 
-    <h2>Class/Semester Selection</h2>
-    <p></p>
 
-    <h2>Transportation</h2>
-    <p></p>
+ <div id="slideshow-container">
+     <div id="bigimages">
+         <img src="images/pagetwo/seville.jpg" alt="Me in Cordoba" id="MADWorld">
+         <img src="images/pagetwo/wishwall.jpg" alt="Me at La Tienda de Deseos" id="semester">
+         <img src="images/pagetwo/metro.jpg" alt="Metro Station" id="transportation">
+         <img src="images/pagetwo/park.jpeg" alt="El Retiro Park" id="shock">
+         
+     </div>
+     <div id="photoinfo">        
+         <div id="MADWorldinfo">
+             <h2>MADWorld</h2>
+             <p>
+                One of the cool things about Syracuse universities abroad program is that they have this program known as MADWorld. This program offers multiple different events every week to further immerse yourself in the culture of Madrid through activities and trips. All of these events are easy and free to sign up for once you download the apps that the university mandates you to have during orientation. I can’t stress enough that I recommend taking as many MADWorld events as you can. Obviously, everyone’s schedules are different, but the program is a great job at offering enough activities throughout the week, so you’re sure to make at least one. You can also sign up for an all expenses paid weekend vacation in Seville. This trip is much more structured and has activities planned back to back, so you would definitely have less flexibility than a trip you plan on your own. However, I still would absolutely recommend going, as it’s an opportunity to see a much different city that is already included in the price you paid for the trip abroad. 
+             </p>
+         </div>
+         <div id="semesterinfo">
+             <h2>Class/Semester Selection</h2>
+             <p>
+                An unconventional thing about my abroad experience was that I chose to study during the summer semester rather than the typical spring or fall options. However, I do think that this choice was absolutely the best for me because of the trajectory of my schedule and course requirements I needed for my personal studies at Syracuse. The university offers several different timeslots and course selections to sign up for, so even if your abroad experience isn’t exactly what you thought it would be, I would definitely take the time to plan out and choose what’s best for you. Taking a spring or fall semester abroad program offers great flexibility as you’re there for a much longer time. But if you take the summer program, it costs less for residence and  could be better for homesickness. Additionally, summer courses have less responsibilities for workload, so you would still be getting the opportunity to take up to two 3  credit courses while you were there, and I have more opportunity to explore the country.
 
-    <h2>Reverse Culture Shock</h2>
-    <p></p>
+            </p>
+         </div>
+         <div id="transportationinfo">
+             <h2>Transportation</h2>
+             <p>
+                When you sign up for the abroad program, Syracuse includes a MetroCard in the tuition. As I mentioned on my experiences and adventures page, this card lets you take an unlimited amount of rides every day for a month (which is how much the university covers for the summer program). Not only does discard cover subways from stops within Madrid’s city, but it also takes you to neighboring cities within close distances. The subway systems are open from 6 AM to 2 AM every day and the trains don’t even require purchasing official tickets. Take advantage of the ease and low cost of transportation while you were there because I was able to visit so many places outside of the neighborhood, my residence and the school's academic institution. 
+            </p>
+         </div>
+         <div id="shockinfo">
+             <h2>Reverse Culture Shock</h2>
+             <p>
+                Everybody talks about when you visit a country you’re not familiar with and have culture shock. However, one of the unknown symptoms of studying abroad that I experienced was coming back to the United States and feeling what is called reverse culture shock. This is essentially the disorientation you feel after spending a long amount of time traveling abroad. Maybe people say this can make you feel isolated or misunderstood. Sometimes when you have traveled or lived an entirely new experience, you gain different views or daily routines. Then you come back to a place where the people around you haven’t changed in the same way and it feels like you’re being taken back in time. For me, the juxtaposition of going out every day and hanging out with several friends compared to being home and having to return to my standard routine practices made me feel extremely lonely. And I’m someone who would absolutely categorize themselves as an introvert, but the difference felt confusing. This doesn’t mean you should let your worries about feeling different impact your decision to go abroad, it’s more so a heads up that if you feel isolated after coming back, you’re not alone. My summer abroad experience is something I wouldn’t trade for the world and I’m so glad I got the opportunity to expand my horizons a bit more.
+             </p>
+         </div>
+     </div>
+     <div id="thumbnails">
+            <button onclick="PhotosOff(); MADWorldOn();" aria-label="View MADWorld">
+                <img src="images/pagetwo/seville.jpg" alt="Me in Cordoba">
+            </button>
 
-    <img src="" alt="">
-    <img src="" alt="">
+            <button onclick="PhotosOff(); SemesterOn();" aria-label="View Class and Semester Selection">
+                <img src="images/pagetwo/wishwall.jpg" alt="Me at La Tienda de Deseos">
+            </button>
 
-    <hr>
+            <button onclick="PhotosOff(); TransportationOn();" aria-label="View Transportation">
+                <img src="images/pagetwo/metro.jpg" alt="Metro Station">
+            </button>
+
+            <button onclick="PhotosOff(); ShockOn();" aria-label="View Mars">
+                <img src="images/pagetwo/park.jpeg" alt="El Retiro Park">
+            </button>
+        </div>
+
+ </div>
+</div>
+
+<hr>
     <footer>
-        <a href="malito:nakurian@syr.edu">Email</a> <br>
+        <a href="mailto:nakurian@syr.edu">Email</a> <br>
         <a href="https://www.instagram.com/nadiakurian/">Instagram</a>
     </footer>
-    
-</body>
-</html>
+
+ </body>
+ </html>
